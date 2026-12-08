@@ -80,7 +80,8 @@ shortchain:
     worker-id: 1                    # 机器 ID（多实例需不同）
     datacenter-id: 1                # 数据中心 ID
   bloom:
-    expected-insertions: 100000000  # 布隆预期数据量 1 亿
+    expected-insertions: 1000000  # 布隆预期数据量 100 万（实测 41 条，留 100 倍余量；原 1 亿超配）
     false-positive-rate: 0.01       # 误判率 1%
+    warm-up-enabled: true  # 预热
 
 
